@@ -44,7 +44,3 @@ Total payment = EMI × n; total interest = total payment − P.
 - Form state is kept as raw strings so users can clear/retype fields; parsing happens only in `validate`.
 - Results are derived with `useMemo`, so no duplicated state.
 - Rounding is for display only; calculations use full precision.
-=======
-# -emi-calculator
-Free online EMI Calculator to instantly find your monthly loan installment. Enter the loan amount, interest rate, and tenure to see your EMI, total interest, and total payment with a clear principal vs. interest chart. Works for home, car, personal, and education loans. Plan your budget and compare loan options before you apply.
->>>>>>> 5c490b021d79328a73a4f0575d8fade053980635
