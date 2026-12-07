@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # EMI Loan Calculator
 
 A small React component that calculates the monthly EMI and total interest for a loan.
