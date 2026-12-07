@@ -1,0 +1,126 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f4f6fb;
+  --card: #fff;
+  --fg: #12182b;
+  --muted: #5d6785;
+  --line: #d9dfee;
+  --acc: #3b5bfd;
+  --bad: #d92d20;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1220;
+    --card: #171d33;
+    --fg: #e8ecf8;
+    --muted: #9aa5c7;
+    --line: #2a3354;
+    --acc: #7b93ff;
+    --bad: #ff7a70;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 16px;
+  background: var(--bg);
+  color: var(--fg);
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+.emi {
+  max-width: 420px;
+  margin: 0 auto;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px;
+}
+h1 {
+  font-size: 1.3rem;
+  margin: 0 0 16px;
+}
+.field {
+  margin-bottom: 4px;
+}
+label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--acc);
+  outline-offset: 1px;
+}
+input[aria-invalid="true"] {
+  border-color: var(--bad);
+}
+.tenure {
+  display: flex;
+  gap: 8px;
+}
+.tenure select {
+  width: 110px;
+}
+.error {
+  color: var(--bad);
+  font-size: 0.78rem;
+  margin: 4px 0 0;
+  min-height: 1.1em;
+}
+.out {
+  margin-top: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.emi-val {
+  text-align: center;
+}
+.emi-val span {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.emi-val strong {
+  font-size: 2rem;
+  color: var(--acc);
+}
+dl {
+  margin: 16px 0 0;
+}
+dl div {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+dt {
+  color: var(--muted);
+}
+dd {
+  margin: 0;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.hint {
+  color: var(--muted);
+  text-align: center;
+}
